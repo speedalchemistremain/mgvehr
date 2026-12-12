@@ -1,0 +1,2104 @@
+{
+ "generated_at": "2026-11-04T19:50:33+00:00",
+ "companies": [
+  {
+   "slug": "anthropic",
+   "name": "Anthropic",
+   "tier": 0,
+   "ats": "greenhouse",
+   "token": "anthropic",
+   "fetched": 680,
+   "published": 5,
+   "status": "ok"
+  },
+  {
+   "slug": "openai",
+   "name": "OpenAI",
+   "tier": 0,
+   "ats": "ashby",
+   "token": "openai",
+   "fetched": 814,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "xai",
+   "name": "xAI",
+   "tier": 0,
+   "ats": "greenhouse",
+   "token": "xai",
+   "fetched": 301,
+   "published": 2,
+   "status": "ok"
+  },
+  {
+   "slug": "mistral-ai",
+   "name": "Mistral AI",
+   "tier": 0,
+   "ats": "ashby",
+   "token": "mistral.ai",
+   "fetched": 235,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "cohere",
+   "name": "Cohere",
+   "tier": 0,
+   "ats": "ashby",
+   "token": "cohere",
+   "fetched": 117,
+   "published": 2,
+   "status": "ok"
+  },
+  {
+   "slug": "thinking-machines",
+   "name": "Thinking Machines Lab",
+   "tier": 0,
+   "ats": "ashby",
+   "token": "thinkingmachines",
+   "fetched": 54,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "reflection-ai",
+   "name": "Reflection AI",
+   "tier": 0,
+   "ats": "ashby",
+   "token": "reflectionai",
+   "fetched": 44,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "cognition",
+   "name": "Cognition",
+   "tier": 0,
+   "ats": "ashby",
+   "token": "cognition",
+   "fetched": 107,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "anysphere",
+   "name": "Anysphere (Cursor)",
+   "tier": 0,
+   "ats": "ashby",
+   "token": "cursor",
+   "fetched": 119,
+   "published": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "perplexity",
+   "name": "Perplexity",
+   "tier": 0,
+   "ats": "ashby",
+   "token": "perplexity",
+   "fetched": 137,
+   "published": 4,
+   "status": "ok"
+  },
+  {
+   "slug": "scale-ai",
+   "name": "Scale AI",
+   "tier": 0,
+   "ats": "greenhouse",
+   "token": "scaleai",
+   "fetched": 166,
+   "published": 6,
+   "status": "ok"
+  },
+  {
+   "slug": "sierra",
+   "name": "Sierra",
+   "tier": 0,
+   "ats": "ashby",
+   "token": "sierra",
+   "fetched": 215,
+   "published": 3,
+   "status": "ok"
+  },
+  {
+   "slug": "harvey",
+   "name": "Harvey",
+   "tier": 0,
+   "ats": "ashby",
+   "token": "harvey",
+   "fetched": 371,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "poolside",
+   "name": "Poolside",
+   "tier": 0,
+   "ats": "ashby",
+   "token": "poolside",
+   "fetched": 3,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "elevenlabs",
+   "name": "ElevenLabs",
+   "tier": 0,
+   "ats": "ashby",
+   "token": "elevenlabs",
+   "fetched": 144,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "mercor",
+   "name": "Mercor",
+   "tier": 0,
+   "ats": "ashby",
+   "token": "mercor",
+   "fetched": 90,
+   "published": 5,
+   "status": "ok"
+  },
+  {
+   "slug": "physical-intelligence",
+   "name": "Physical Intelligence",
+   "tier": 0,
+   "ats": "ashby",
+   "token": "physicalintelligence",
+   "fetched": 44,
+   "published": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "figure-ai",
+   "name": "Figure AI",
+   "tier": 0,
+   "ats": "greenhouse",
+   "token": "figureai",
+   "fetched": 102,
+   "published": 6,
+   "status": "ok"
+  },
+  {
+   "slug": "character-ai",
+   "name": "Character.AI",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "character",
+   "fetched": 13,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "decagon",
+   "name": "Decagon",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "decagon",
+   "fetched": 132,
+   "published": 2,
+   "status": "ok"
+  },
+  {
+   "slug": "luma-ai",
+   "name": "Luma AI",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "lumaai",
+   "fetched": 28,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "suno",
+   "name": "Suno",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "suno",
+   "fetched": 71,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "runway",
+   "name": "Runway",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "runway",
+   "fetched": 3,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "langchain",
+   "name": "LangChain",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "langchain",
+   "fetched": 103,
+   "published": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "together-ai",
+   "name": "Together AI",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "togetherai",
+   "fetched": 86,
+   "published": 13,
+   "status": "ok"
+  },
+  {
+   "slug": "fireworks-ai",
+   "name": "Fireworks AI",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "fireworks",
+   "fetched": 90,
+   "published": 3,
+   "status": "ok"
+  },
+  {
+   "slug": "baseten",
+   "name": "Baseten",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "baseten",
+   "fetched": 104,
+   "published": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "modal",
+   "name": "Modal",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "modal",
+   "fetched": 42,
+   "published": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "cerebras",
+   "name": "Cerebras",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "cerebras",
+   "fetched": 115,
+   "published": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "sambanova",
+   "name": "SambaNova",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "sambanovasystems",
+   "fetched": 72,
+   "published": 9,
+   "status": "ok"
+  },
+  {
+   "slug": "etched",
+   "name": "Etched",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "etched",
+   "fetched": 122,
+   "published": 4,
+   "status": "ok"
+  },
+  {
+   "slug": "tenstorrent",
+   "name": "Tenstorrent",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "tenstorrent",
+   "fetched": 125,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "amazon",
+   "name": "Amazon",
+   "tier": 1,
+   "ats": "amazon",
+   "token": "amazon",
+   "fetched": 11,
+   "published": 11,
+   "status": "ok"
+  },
+  {
+   "slug": "netflix",
+   "name": "Netflix",
+   "tier": 1,
+   "ats": "eightfold",
+   "token": "netflix.com",
+   "fetched": 391,
+   "published": 3,
+   "status": "ok"
+  },
+  {
+   "slug": "nvidia",
+   "name": "NVIDIA",
+   "tier": 1,
+   "ats": "workday",
+   "token": "nvidia",
+   "fetched": 40,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "salesforce",
+   "name": "Salesforce",
+   "tier": 1,
+   "ats": "workday",
+   "token": "salesforce",
+   "fetched": 40,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "adobe",
+   "name": "Adobe",
+   "tier": 1,
+   "ats": "workday",
+   "token": "adobe",
+   "fetched": 40,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "intel",
+   "name": "Intel",
+   "tier": 2,
+   "ats": "workday",
+   "token": "intel",
+   "fetched": 16,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "amd",
+   "name": "AMD",
+   "tier": 1,
+   "ats": "none",
+   "token": null,
+   "fetched": 0,
+   "published": 0,
+   "status": "link-only"
+  },
+  {
+   "slug": "broadcom",
+   "name": "Broadcom",
+   "tier": 2,
+   "ats": "workday",
+   "token": "broadcom",
+   "fetched": 289,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "qualcomm",
+   "name": "Qualcomm",
+   "tier": 2,
+   "ats": "none",
+   "token": null,
+   "fetched": 0,
+   "published": 0,
+   "status": "link-only"
+  },
+  {
+   "slug": "google",
+   "name": "Google",
+   "tier": 1,
+   "ats": "none",
+   "token": null,
+   "fetched": 0,
+   "published": 0,
+   "status": "link-only"
+  },
+  {
+   "slug": "meta",
+   "name": "Meta",
+   "tier": 1,
+   "ats": "none",
+   "token": null,
+   "fetched": 0,
+   "published": 0,
+   "status": "link-only"
+  },
+  {
+   "slug": "apple",
+   "name": "Apple",
+   "tier": 1,
+   "ats": "none",
+   "token": null,
+   "fetched": 0,
+   "published": 0,
+   "status": "link-only"
+  },
+  {
+   "slug": "microsoft",
+   "name": "Microsoft",
+   "tier": 1,
+   "ats": "none",
+   "token": null,
+   "fetched": 0,
+   "published": 0,
+   "status": "link-only"
+  },
+  {
+   "slug": "tesla",
+   "name": "Tesla",
+   "tier": 2,
+   "ats": "none",
+   "token": null,
+   "fetched": 0,
+   "published": 0,
+   "status": "link-only"
+  },
+  {
+   "slug": "snowflake",
+   "name": "Snowflake",
+   "tier": 1,
+   "ats": "none",
+   "token": null,
+   "fetched": 0,
+   "published": 0,
+   "status": "link-only"
+  },
+  {
+   "slug": "jump-trading",
+   "name": "Jump Trading",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "jumptrading",
+   "fetched": 93,
+   "published": 17,
+   "status": "ok"
+  },
+  {
+   "slug": "drw",
+   "name": "DRW",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "drweng",
+   "fetched": 162,
+   "published": 7,
+   "status": "ok"
+  },
+  {
+   "slug": "tower-research",
+   "name": "Tower Research Capital",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "towerresearchcapital",
+   "fetched": 90,
+   "published": 5,
+   "status": "ok"
+  },
+  {
+   "slug": "point72",
+   "name": "Point72 / Cubist",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "point72",
+   "fetched": 192,
+   "published": 16,
+   "status": "ok"
+  },
+  {
+   "slug": "squarepoint",
+   "name": "Squarepoint Capital",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "squarepointcapital",
+   "fetched": 90,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "imc",
+   "name": "IMC Trading",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "imc",
+   "fetched": 157,
+   "published": 12,
+   "status": "ok"
+  },
+  {
+   "slug": "qube-rt",
+   "name": "Qube Research & Technologies",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "quberesearchandtechnologies",
+   "fetched": 202,
+   "published": 2,
+   "status": "ok"
+  },
+  {
+   "slug": "old-mission",
+   "name": "Old Mission Capital",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "oldmissioncapital",
+   "fetched": 0,
+   "published": 0,
+   "status": "FETCH FAILED"
+  },
+  {
+   "slug": "akuna",
+   "name": "Akuna Capital",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "akunacapital",
+   "fetched": 32,
+   "published": 13,
+   "status": "ok"
+  },
+  {
+   "slug": "pdt-partners",
+   "name": "PDT Partners",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "pdtpartners",
+   "fetched": 12,
+   "published": 5,
+   "status": "ok"
+  },
+  {
+   "slug": "five-rings",
+   "name": "Five Rings",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "fiveringsllc",
+   "fetched": 17,
+   "published": 8,
+   "status": "ok"
+  },
+  {
+   "slug": "schonfeld",
+   "name": "Schonfeld",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "schonfeld",
+   "fetched": 70,
+   "published": 6,
+   "status": "ok"
+  },
+  {
+   "slug": "aqr",
+   "name": "AQR Capital",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "aqr",
+   "fetched": 55,
+   "published": 6,
+   "status": "ok"
+  },
+  {
+   "slug": "xtx-markets",
+   "name": "XTX Markets",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "xtxmarketstechnologies",
+   "fetched": 7,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "bridgewater",
+   "name": "Bridgewater Associates",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "bridgewater89",
+   "fetched": 22,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "headlands",
+   "name": "Headlands Technologies",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "headlandstechnologiesllc",
+   "fetched": 8,
+   "published": 4,
+   "status": "ok"
+  },
+  {
+   "slug": "man-group",
+   "name": "Man Group",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "mangroup",
+   "fetched": 67,
+   "published": 3,
+   "status": "ok"
+  },
+  {
+   "slug": "vatic-labs",
+   "name": "Vatic Labs",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "vaticlabs",
+   "fetched": 8,
+   "published": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "quadrature",
+   "name": "Quadrature Capital",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "quadraturecapital",
+   "fetched": 3,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "ctc-campus",
+   "name": "Chicago Trading Company",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "chicagotradingcampus",
+   "fetched": 8,
+   "published": 4,
+   "status": "ok"
+  },
+  {
+   "slug": "ctc-lateral",
+   "name": "Chicago Trading Company (Lateral)",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "chicagotrading",
+   "fetched": 17,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "radix-university",
+   "name": "Radix Trading",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "radixuniversity",
+   "fetched": 8,
+   "published": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "radix-experienced",
+   "name": "Radix Trading (Experienced)",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "radixexperienced",
+   "fetched": 7,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "hrt",
+   "name": "Hudson River Trading",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "hrttalentcommunity",
+   "fetched": 3,
+   "published": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "exoduspoint",
+   "name": "ExodusPoint",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "exoduspoint",
+   "fetched": 4,
+   "published": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "belvedere",
+   "name": "Belvedere Trading",
+   "tier": 2,
+   "ats": "lever",
+   "token": "belvederetrading",
+   "fetched": 17,
+   "published": 6,
+   "status": "ok"
+  },
+  {
+   "slug": "voleon",
+   "name": "The Voleon Group",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "voleon",
+   "fetched": 65,
+   "published": 2,
+   "status": "ok"
+  },
+  {
+   "slug": "marshall-wace",
+   "name": "Marshall Wace",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "marshallwace",
+   "fetched": 0,
+   "published": 0,
+   "status": "board empty"
+  },
+  {
+   "slug": "jane-street",
+   "name": "Jane Street",
+   "tier": 0,
+   "ats": "none",
+   "token": null,
+   "fetched": 0,
+   "published": 0,
+   "status": "link-only"
+  },
+  {
+   "slug": "citadel",
+   "name": "Citadel",
+   "tier": 0,
+   "ats": "none",
+   "token": null,
+   "fetched": 0,
+   "published": 0,
+   "status": "link-only"
+  },
+  {
+   "slug": "citadel-securities",
+   "name": "Citadel Securities",
+   "tier": 0,
+   "ats": "none",
+   "token": null,
+   "fetched": 0,
+   "published": 0,
+   "status": "link-only"
+  },
+  {
+   "slug": "de-shaw",
+   "name": "D. E. Shaw",
+   "tier": 0,
+   "ats": "none",
+   "token": null,
+   "fetched": 0,
+   "published": 0,
+   "status": "link-only"
+  },
+  {
+   "slug": "optiver",
+   "name": "Optiver",
+   "tier": 0,
+   "ats": "none",
+   "token": null,
+   "fetched": 0,
+   "published": 0,
+   "status": "link-only"
+  },
+  {
+   "slug": "two-sigma",
+   "name": "Two Sigma",
+   "tier": 0,
+   "ats": "none",
+   "token": null,
+   "fetched": 0,
+   "published": 0,
+   "status": "link-only"
+  },
+  {
+   "slug": "sig",
+   "name": "SIG (Susquehanna)",
+   "tier": 1,
+   "ats": "none",
+   "token": null,
+   "fetched": 0,
+   "published": 0,
+   "status": "link-only"
+  },
+  {
+   "slug": "millennium",
+   "name": "Millennium",
+   "tier": 1,
+   "ats": "none",
+   "token": null,
+   "fetched": 0,
+   "published": 0,
+   "status": "link-only"
+  },
+  {
+   "slug": "databricks",
+   "name": "Databricks",
+   "tier": 0,
+   "ats": "greenhouse",
+   "token": "databricks",
+   "fetched": 912,
+   "published": 7,
+   "status": "ok"
+  },
+  {
+   "slug": "stripe",
+   "name": "Stripe",
+   "tier": 0,
+   "ats": "greenhouse",
+   "token": "stripe",
+   "fetched": 749,
+   "published": 9,
+   "status": "ok"
+  },
+  {
+   "slug": "figma",
+   "name": "Figma",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "figma",
+   "fetched": 145,
+   "published": 7,
+   "status": "ok"
+  },
+  {
+   "slug": "vercel",
+   "name": "Vercel",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "vercel",
+   "fetched": 87,
+   "published": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "notion",
+   "name": "Notion",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "notion",
+   "fetched": 146,
+   "published": 5,
+   "status": "ok"
+  },
+  {
+   "slug": "linear",
+   "name": "Linear",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "linear",
+   "fetched": 31,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "supabase",
+   "name": "Supabase",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "supabase",
+   "fetched": 70,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "clickhouse",
+   "name": "ClickHouse",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "clickhouse",
+   "fetched": 0,
+   "published": 0,
+   "status": "FETCH FAILED"
+  },
+  {
+   "slug": "datadog",
+   "name": "Datadog",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "datadog",
+   "fetched": 379,
+   "published": 2,
+   "status": "ok"
+  },
+  {
+   "slug": "mongodb",
+   "name": "MongoDB",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "mongodb",
+   "fetched": 344,
+   "published": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "cloudflare",
+   "name": "Cloudflare",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "cloudflare",
+   "fetched": 445,
+   "published": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "grafana-labs",
+   "name": "Grafana Labs",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "grafanalabs",
+   "fetched": 125,
+   "published": 3,
+   "status": "ok"
+  },
+  {
+   "slug": "elastic",
+   "name": "Elastic",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "elastic",
+   "fetched": 423,
+   "published": 4,
+   "status": "ok"
+  },
+  {
+   "slug": "twilio",
+   "name": "Twilio",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "twilio",
+   "fetched": 118,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "fastly",
+   "name": "Fastly",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "fastly",
+   "fetched": 55,
+   "published": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "temporal",
+   "name": "Temporal",
+   "tier": 2,
+   "ats": "ashby",
+   "token": "temporal",
+   "fetched": 80,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "sentry",
+   "name": "Sentry",
+   "tier": 2,
+   "ats": "ashby",
+   "token": "sentry",
+   "fetched": 39,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "postman",
+   "name": "Postman",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "postman",
+   "fetched": 0,
+   "published": 0,
+   "status": "FETCH FAILED"
+  },
+  {
+   "slug": "render",
+   "name": "Render",
+   "tier": 2,
+   "ats": "ashby",
+   "token": "render",
+   "fetched": 36,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "railway",
+   "name": "Railway",
+   "tier": 2,
+   "ats": "ashby",
+   "token": "railway",
+   "fetched": 7,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "replit",
+   "name": "Replit",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "replit",
+   "fetched": 31,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "zed",
+   "name": "Zed",
+   "tier": 2,
+   "ats": "ashby",
+   "token": "zed",
+   "fetched": 2,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "warp",
+   "name": "Warp",
+   "tier": 2,
+   "ats": "ashby",
+   "token": "warp",
+   "fetched": 18,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "lovable",
+   "name": "Lovable",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "lovable",
+   "fetched": 79,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "airtable",
+   "name": "Airtable",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "airtable",
+   "fetched": 5,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "asana",
+   "name": "Asana",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "asana",
+   "fetched": 109,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "amplitude",
+   "name": "Amplitude",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "amplitude",
+   "fetched": 0,
+   "published": 0,
+   "status": "FETCH FAILED"
+  },
+  {
+   "slug": "mixpanel",
+   "name": "Mixpanel",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "mixpanel",
+   "fetched": 43,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "gong",
+   "name": "Gong",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "gongio",
+   "fetched": 89,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "okta",
+   "name": "Okta",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "okta",
+   "fetched": 359,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "vanta",
+   "name": "Vanta",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "vanta",
+   "fetched": 83,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "tailscale",
+   "name": "Tailscale",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "tailscale",
+   "fetched": 38,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "verkada",
+   "name": "Verkada",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "verkada",
+   "fetched": 337,
+   "published": 14,
+   "status": "ok"
+  },
+  {
+   "slug": "ramp",
+   "name": "Ramp",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "ramp",
+   "fetched": 167,
+   "published": 5,
+   "status": "ok"
+  },
+  {
+   "slug": "plaid",
+   "name": "Plaid",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "plaid",
+   "fetched": 141,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "brex",
+   "name": "Brex",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "brex",
+   "fetched": 270,
+   "published": 3,
+   "status": "ok"
+  },
+  {
+   "slug": "mercury",
+   "name": "Mercury",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "mercury",
+   "fetched": 77,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "coinbase",
+   "name": "Coinbase",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "coinbase",
+   "fetched": 237,
+   "published": 11,
+   "status": "ok"
+  },
+  {
+   "slug": "robinhood",
+   "name": "Robinhood",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "robinhood",
+   "fetched": 159,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "affirm",
+   "name": "Affirm",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "affirm",
+   "fetched": 179,
+   "published": 6,
+   "status": "ok"
+  },
+  {
+   "slug": "chime",
+   "name": "Chime",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "chime",
+   "fetched": 70,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "gusto",
+   "name": "Gusto",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "gusto",
+   "fetched": 80,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "discord",
+   "name": "Discord",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "discord",
+   "fetched": 31,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "reddit",
+   "name": "Reddit",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "reddit",
+   "fetched": 160,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "airbnb",
+   "name": "Airbnb",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "airbnb",
+   "fetched": 206,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "pinterest",
+   "name": "Pinterest",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "pinterest",
+   "fetched": 169,
+   "published": 10,
+   "status": "ok"
+  },
+  {
+   "slug": "roblox",
+   "name": "Roblox",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "roblox",
+   "fetched": 265,
+   "published": 7,
+   "status": "ok"
+  },
+  {
+   "slug": "doordash",
+   "name": "DoorDash",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "doordashusa",
+   "fetched": 438,
+   "published": 7,
+   "status": "ok"
+  },
+  {
+   "slug": "instacart",
+   "name": "Instacart",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "instacart",
+   "fetched": 86,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "lyft",
+   "name": "Lyft",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "lyft",
+   "fetched": 179,
+   "published": 5,
+   "status": "ok"
+  },
+  {
+   "slug": "dropbox",
+   "name": "Dropbox",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "dropbox",
+   "fetched": 29,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "flexport",
+   "name": "Flexport",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "flexport",
+   "fetched": 187,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "faire",
+   "name": "Faire",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "faire",
+   "fetched": 65,
+   "published": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "klaviyo",
+   "name": "Klaviyo",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "klaviyo",
+   "fetched": 148,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "attentive",
+   "name": "Attentive",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "attentive",
+   "fetched": 25,
+   "published": 0,
+   "status": "none matched"
+  },
+  {
+   "slug": "palantir",
+   "name": "Palantir",
+   "tier": 1,
+   "ats": "lever",
+   "token": "palantir",
+   "fetched": 309,
+   "published": 53,
+   "status": "ok"
+  },
+  {
+   "slug": "anduril",
+   "name": "Anduril Industries",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "andurilindustries",
+   "fetched": 2471,
+   "published": 33,
+   "status": "ok"
+  },
+  {
+   "slug": "spacex",
+   "name": "SpaceX",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "spacex",
+   "fetched": 2846,
+   "published": 32,
+   "status": "ok"
+  },
+  {
+   "slug": "waymo",
+   "name": "Waymo",
+   "tier": 1,
+   "ats": "greenhouse",
+   "token": "waymo",
+   "fetched": 364,
+   "published": 49,
+   "status": "ok"
+  },
+  {
+   "slug": "applied-intuition",
+   "name": "Applied Intuition",
+   "tier": 1,
+   "ats": "ashby",
+   "token": "applied",
+   "fetched": 320,
+   "published": 16,
+   "status": "ok"
+  },
+  {
+   "slug": "nuro",
+   "name": "Nuro",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "nuro",
+   "fetched": 93,
+   "published": 2,
+   "status": "ok"
+  },
+  {
+   "slug": "samsara",
+   "name": "Samsara",
+   "tier": 2,
+   "ats": "greenhouse",
+   "token": "samsara",
+   "fetched": 281,
+   "published": 3,
+   "status": "ok"
+  }
+ ],
+ "rejections": {
+  "not a US location": 6236,
+  "senior/experienced role": 4175,
+  "title is not a technical role": 4027,
+  "non-technical role": 3350,
+  "not an early-career posting": 2922,
+  "non-CS engineering discipline": 930,
+  "quant role without early-career marker": 248,
+  "research role without early-career marker": 138
+ },
+ "rejection_samples": {
+  "non-technical role": [
+   "Anthropic — 3P Revenue Accounting & Reporting",
+   "Anthropic — Account Executive, AI Native",
+   "Anthropic — Account Executive, Nonprofit",
+   "Anthropic — Account Executive, Startups",
+   "Anthropic — Accounting Analytics & BI Engineer",
+   "Anthropic — AWS GTM Partnership Lead, Global System Integrators",
+   "Anthropic — AWS GTM Partnership Lead, Public Sector & Nonprofits",
+   "Anthropic — Business Development Representative",
+   "Anthropic — Business Systems Analyst, GTM Systems",
+   "Anthropic — Commercial Counsel, GTM",
+   "Anthropic — Commercialization Program Manager",
+   "Anthropic — Contracts Manager, GTM"
+  ],
+  "not a US location": [
+   "Anthropic — Account Executive - Public Sector (ASEAN)",
+   "Anthropic — Account Executive, Startups",
+   "Anthropic — Anthropic Research Resident",
+   "Anthropic — APAC GTM Enablement Lead",
+   "Anthropic — APAC Recruiting Coordinator",
+   "Anthropic — APAC Tax Lead",
+   "Anthropic — Applied AI Architect",
+   "Anthropic — Applied AI Architect",
+   "Anthropic — Applied AI Architect",
+   "Anthropic — Applied AI Architect",
+   "Anthropic — Applied AI Architect, Digital Natives Business",
+   "Anthropic — Applied AI Architect ( Global Customers)"
+  ],
+  "title is not a technical role": [
+   "Anthropic — Activation Manager, Beneficial Deployments",
+   "Anthropic — Audit Operations Lead",
+   "Anthropic — AV Operations Specialist",
+   "Anthropic — AV Production Specialist",
+   "Anthropic — Brand Insights, Measurement Lead",
+   "Anthropic — Channel Partner Manager, Public Sector",
+   "Anthropic — Commercial Counsel, SPARC",
+   "Anthropic — Communications Manager, Safeguards",
+   "Anthropic — Communications Manager, The Anthropic Institute",
+   "Anthropic — Content Strategy Lead, Executive Programs",
+   "Anthropic — Corporate Counsel, M&A",
+   "Anthropic — Corporate Finance & Strategy, Strategic Transactions"
+  ],
+  "not an early-career posting": [
+   "Anthropic — AI Infrastructure Operations, Demand Planning",
+   "Anthropic — Applied AI Demo Engineer",
+   "Anthropic — Applied AI Engineer, Beneficial Deployments (Life Sciences)",
+   "Anthropic — Applied AI Engineer, Enterprise",
+   "Anthropic — Applied AI Engineer, Public Sector",
+   "Anthropic — Applied AI Engineer, Startups (Life Sciences)",
+   "Anthropic — Applied AI Engineer, Startups (Physical AI)",
+   "Anthropic — Audit, Security GRC",
+   "Anthropic — Autonomous Systems Security Engineer",
+   "Anthropic — AV Engineer, Builds and Design",
+   "Anthropic — AV Engineer, Platform & Automation",
+   "Anthropic — Business Systems Analyst, New Product Introduction"
+  ],
+  "senior/experienced role": [
+   "Anthropic — AI Outcomes Manager, Financial Services",
+   "Anthropic — AI Outcomes Manager, GSI",
+   "Anthropic — AI Outcomes Manager, Strategic Tech",
+   "Anthropic — AI Outcomes Manager, Strategic Tech (Spanish-speaking)",
+   "Anthropic — Applied AI Architect, Beneficial Deployments (Global & Public Health)",
+   "Anthropic — Applied AI Architect, Beneficial Deployments (Life Sciences Community & Enablement)",
+   "Anthropic — Applied AI Architect, Commercial",
+   "Anthropic — Applied AI Architect, Cyber Specialist",
+   "Anthropic — Applied AI Architect, Enterprise Tech",
+   "Anthropic — Applied AI Architect, Industries",
+   "Anthropic — Applied AI Architect, Partnerships",
+   "Anthropic — Applied AI Architect, Public Sector"
+  ],
+  "research role without early-career marker": [
+   "Anthropic — Applied AI, Research Engineer",
+   "Anthropic — ML/Research Engineer, Safeguards",
+   "Anthropic — Research Engineer, Chip Design RL",
+   "Anthropic — Research Engineer, Code RL (Reinforcement Learning)",
+   "Anthropic — Research Engineer, Computer Use",
+   "Anthropic — Research Engineer, Cybersecurity RL (Reinforcement Learning)",
+   "Anthropic — Research Engineer, Discovery",
+   "Anthropic — Research Engineer, Interpretability",
+   "Anthropic — Research Engineer, Knowledge Team",
+   "Anthropic — Research Engineer, Life Sciences",
+   "Anthropic — Research Engineer, Machine Learning (Reinforcement Learning)",
+   "Anthropic — Research Engineer, Machine Learning (RL Velocity)"
+  ],
+  "non-CS engineering discipline": [
+   "Anthropic — Data Center Electrical Engineer – Design",
+   "Anthropic — Data Center Mechanical Engineer",
+   "Anthropic — Field Engineer, Data Center Design and Engineering",
+   "Anthropic — Manufacturing Quality Engineer, Data Center Power & Cooling",
+   "Anthropic — Supply Chain Delivery Manager, Data Center Power & Cooling OFE",
+   "Anysphere (Cursor) — Field Engineer",
+   "Anysphere (Cursor) — Field Engineer, Public Sector",
+   "Databricks — Principal Security Field Engineer",
+   "Databricks — Sr. Forward Deployed Engineer (FDE) - Manufacturing",
+   "Databricks — Sr. Forward Deployed Engineer (FDE) - Manufacturing",
+   "Databricks — Sr. Forward Deployed Engineer (FDE) - Manufacturing",
+   "Databricks — Sr. Forward Deployed Engineer (FDE) - Manufacturing"
+  ],
+  "quant role without early-career marker": [
+   "Stripe — Data Scientist, FX Quantitative Research",
+   "AQR Capital — 2027 PhD Summer Associate, Machine Learning Research",
+   "AQR Capital — Application Support Engineer",
+   "AQR Capital — Data Scientist, Machine Learning",
+   "AQR Capital — Desktop Support Engineer",
+   "AQR Capital — Electronic Trader Analyst",
+   "AQR Capital — Global Stock Selection - Implementation Researcher",
+   "AQR Capital — Global Stock Selection Research - Analyst/Associate",
+   "AQR Capital — Global Stock Selection Researcher – Alternative Data",
+   "AQR Capital — Global Stock Selection Research – Technical Signals",
+   "AQR Capital — Managed Futures & Commodities Research Analyst",
+   "AQR Capital — Research & Portfolio Management Engineering - Analyst"
+  ]
+ },
+ "zero_published_samples": {
+  "cognition": [
+   "Technical Recruiter - Japan — not a US location",
+   "General Application - Cognition — title is not a technical role",
+   "Research Engineer, Post-Training — research role without early-career marker",
+   "Founding Recruiting Operations Coordinator - APJ — not a US location",
+   "Founding GTM Recruiter - Japan — not a US location",
+   "Event Marketer — title is not a technical role",
+   "Forward Deployed Engineer - US — not an early-career posting",
+   "Applied AI Transformation Manager — senior/experienced role"
+  ],
+  "elevenlabs": [
+   "Account Manager - India — not a US location",
+   "Enterprise Solutions Engineer - USA — not an early-career posting",
+   "Account Executive - Japan — not a US location",
+   "Full-Stack Engineer (Backend Leaning) — not an early-career posting",
+   "Forward Deployed Engineer - Software Engineer - USA — not an early-career posting",
+   "Full-Stack Engineer — not an early-career posting",
+   "Account Executive, Mid Market - India — not a US location",
+   "Research Engineer — research role without early-career marker"
+  ],
+  "harvey": [
+   "Legal Engineering Manager (Law Firm, Litigation/Regulatory) — senior/experienced role",
+   "Customer Success Manager, Mid Market, EMEA — not a US location",
+   "Enterprise Customer Success Manager — non-technical role",
+   "Senior Software Engineer, Frontend — senior/experienced role",
+   "Legal Product Architect — title is not a technical role",
+   "Account Executive, Enterprise, EMEA — not a US location",
+   "Senior Product Security Engineer — senior/experienced role",
+   "Account Executive, Mid Market, EMEA — not a US location"
+  ],
+  "mistral-ai": [
+   "AI Deployment Strategist - USA — not an early-career posting",
+   "Engineering Manager, Fleet Delivery — not a US location",
+   "AI Scientist, Agentic CAD (AI4Engineering) — not an early-career posting",
+   "Engineering Manager, Storage — not a US location",
+   "Engineering Manager, Sandbox — not a US location",
+   "Customer Success, EMEA — not a US location",
+   "Recruiting Operations Manager — not a US location",
+   "Head of, Financial Systems Engineering — not a US location"
+  ],
+  "openai": [
+   "Research Engineer — research role without early-career marker",
+   "Researcher, Safety Training — not an early-career posting",
+   "Software Engineer, Scaled Abuse — not an early-career posting",
+   "Software Engineer, Data Infrastructure — not an early-career posting",
+   "Training: ML Framework Engineer — not an early-career posting",
+   "Software Engineer, Developer Productivity — not an early-career posting",
+   "Data Engineer — not an early-career posting",
+   "Research Scientist — research role without early-career marker"
+  ],
+  "poolside": [
+   "Member of Engineering (Infrastructure) — not a US location",
+   "Member of Engineering (Inference Infrastructure) — not a US location",
+   "Workplace & People Experience Manager — not a US location"
+  ],
+  "reflection-ai": [
+   "Member of Technical Staff - Pre-Training — senior/experienced role",
+   "Member of Technical Staff - Post-Training — senior/experienced role",
+   "Don't See Your Role? Apply Here! — title is not a technical role",
+   "Member of Technical Staff - Safety — senior/experienced role",
+   "Member of Technical Staff - Evaluations — senior/experienced role",
+   "Member of Deployment Staff — title is not a technical role",
+   "Member of Technical Staff, Human Data Quality Engineer — non-CS engineering discipline",
+   "Member of Technical Staff, Pre-Training Data Quality Engineer — non-CS engineering discipline"
+  ],
+  "thinking-machines": [
+   "Research, General Agents — not an early-career posting",
+   "Software Engineer, Sandboxing — not an early-career posting",
+   "Site Reliability Engineer, Post Training — not an early-career posting",
+   "Software Engineer, Inference — not an early-career posting",
+   "Software Engineer, Infrastructure — not an early-career posting",
+   "Network Engineer, Supercomputing — not an early-career posting",
+   "Reliability Engineer, Supercomputing — not an early-career posting",
+   "Safety Operations Lead — title is not a technical role"
+  ],
+  "adobe": [
+   "Senior Manager, Labor Relations — not a US location",
+   "Sr. Director, Revenue Accounting — non-technical role",
+   "Head of Government Relations & Public Policy, UKI and Middle East — not a US location",
+   "Manager, Firefly FDE — not a US location",
+   "Director and Associate General Counsel, Corporate Legal — title is not a technical role",
+   "Director of Engineering, Real Time Experience (RTX) — not a US location",
+   "Sr Forward Deployed Engineer — not a US location",
+   "Sr. Technical Account Manager — not a US location"
+  ],
+  "airbnb": [
+   "AirCover Specialist, Claims Experience — not a US location",
+   "AirCover Specialist, Claims Experience — not a US location",
+   "Associate Legal Counsel, Japan — not a US location",
+   "Associate Principal, Procurement Innovation Supplier Programs — title is not a technical role",
+   "Business Operations and Growth Lead — title is not a technical role",
+   "Business Operations and Growth Lead, Asia — not a US location",
+   "Business Process Improvement Manager — title is not a technical role",
+   "Campaign Manager, Mexico — not a US location"
+  ],
+  "bridgewater": [
+   "2027 Investment Associate Intern — title is not a technical role",
+   "Associate, Back Office Operations — title is not a technical role",
+   "Associate, Client Service Operations — title is not a technical role",
+   "Campus Talent Associate — title is not a technical role",
+   "Client Investment Research Associate — quant role without early-career marker",
+   "Corporate Concierge — title is not a technical role",
+   "Creative Designer — title is not a technical role",
+   "Data Associate — quant role without early-career marker"
+  ],
+  "character-ai": [
+   "Machine Learning Infrastructure Engineer — not an early-career posting",
+   "Research Engineer, Post-Training (All Industry Levels) — research role without early-career marker",
+   "Software Engineer, Core Product — not an early-career posting",
+   "Software Engineer, Backend — not an early-career posting",
+   "Software Engineer, Monetization — not an early-career posting",
+   "Software Engineer, Backend/Applied ML (Safety & Integrity) — not an early-career posting",
+   "Principal Research Engineer, Post-Training — senior/experienced role",
+   "Research Engineer, AI Safety & Alignment — research role without early-career marker"
+  ],
+  "ctc-lateral": [
+   "AI Engineer — quant role without early-career marker",
+   "Campus Recruiting Coordinator — non-technical role",
+   "C++ Engineering Lead – Delta One — senior/experienced role",
+   "C++ Senior Engineer - Options Market Making Execution — senior/experienced role",
+   "Desk Developer — quant role without early-career marker",
+   "Equity Research Analyst — quant role without early-career marker",
+   "Experienced Software Engineer - US — senior/experienced role",
+   "Options Trader - Asia Hours — quant role without early-career marker"
+  ],
+  "discord": [
+   "Associate Commercial Counsel — title is not a technical role",
+   "Engineering Manager, Machine Learning (Safety) — senior/experienced role",
+   "Engineering Manager, Platform Security — not a US location",
+   "Group Product Manager, Data/ML — senior/experienced role",
+   "IT Ops Engineer - Lisbon — not a US location",
+   "Marketing Program Manager — non-technical role",
+   "Program Manager, Fraud and Payments Risk — non-technical role",
+   "Public Affairs Advisor — title is not a technical role"
+  ],
+  "linear": [
+   "Senior / Staff Fullstack Engineer — not a US location",
+   "Senior / Staff Fullstack Engineer — not a US location",
+   "Senior / Staff Product Engineer — not a US location",
+   "Senior / Staff Product Engineer — not a US location",
+   "Product Engineer — not a US location",
+   "Product Manager — not a US location",
+   "Product Manager — not a US location",
+   "Product Support Specialist, Pacific/Mountain Time — not a US location"
+  ],
+  "lovable": [
+   "Data Platform Engineer — not a US location",
+   "Research Engineering Lead — not a US location",
+   "Product Designer — not a US location",
+   "Brand Designer, Web — not a US location",
+   "Tax Specialist — not a US location",
+   "Staff / Principal Design Engineer, Web — not a US location",
+   "Data Scientist — not a US location",
+   "Application Security Engineer — not a US location"
+  ],
+  "luma-ai": [
+   "Research Scientist / Engineer – Performance Optimization — research role without early-career marker",
+   "Research Scientist / Engineer – Reinforcement Learning Infrastructure — research role without early-career marker",
+   "Research Scientist / Engineer – Training Infrastructure — research role without early-career marker",
+   "Research Scientist - World Model — research role without early-career marker",
+   "Software Engineer - Data Infrastructure — not an early-career posting",
+   "Forward Deployed Creative [Germany] — not a US location",
+   "Software Engineer, Inference — not an early-career posting",
+   "Sales Executive — not a US location"
+  ],
+  "mercury": [
+   "Account Executive — non-technical role",
+   "AML Investigator III — title is not a technical role",
+   "Business Continuity Management Lead — title is not a technical role",
+   "Business Risk Officer — title is not a technical role",
+   "Customer Support Specialist — non-technical role",
+   "Engineering Manager - Bank Accounts — senior/experienced role",
+   "Executive Producer - Brand Creative — title is not a technical role",
+   "Frontend Engineer - Design Systems — not an early-career posting"
+  ],
+  "nvidia": [
+   "Senior Infrastructure Security Engineer – EDA Clusters — not a US location",
+   "Senior Solutions Architect, Networking and GPU System — not a US location",
+   "Senior Applied Research Scientist — senior/experienced role",
+   "Senior Vision Language Model Engineer — senior/experienced role",
+   "Principal Test Design Staff Engineer - Networking — senior/experienced role",
+   "Senior ASIC Front End Infrastructure Engineer — not a US location",
+   "Senior Systems Engineer -- Agentic AI — not a US location",
+   "Network Site Reliability Engineer — not an early-career posting"
+  ],
+  "plaid": [
+   "Strategic Initiatives — title is not a technical role",
+   "TechOps Site Support — title is not a technical role",
+   "TechOps Site Support — title is not a technical role",
+   "Strategic Finance Lead, Product & Engineering — senior/experienced role",
+   "Account Executive - Fintech Named — non-technical role",
+   "Account Executive - SMB — non-technical role",
+   "Product Manager - Connectivity Platform — senior/experienced role",
+   "Strategic Partnerships – Credit | Product & Data — not an early-career posting"
+  ],
+  "radix-experienced": [
+   "AI Engineer — quant role without early-career marker",
+   "HPC Systems Engineer — quant role without early-career marker",
+   "Network Engineer — quant role without early-career marker",
+   "Quantitative Business Analyst — quant role without early-career marker",
+   "Quantitative Business Strategist — quant role without early-career marker",
+   "Quantitative Researcher — quant role without early-career marker",
+   "Quantitative Technologist — quant role without early-career marker"
+  ],
+  "reddit": [
+   "Account Executive, Mid-Market (DACH) — not a US location",
+   "Analytics Engineer — not an early-career posting",
+   "Associate General Counsel, Ads Product — title is not a technical role",
+   "Chief of Staff, Global Sales — non-technical role",
+   "Chief of Staff, Global Sales — non-technical role",
+   "Client Account Manager, Large Customer Sales (Tech) — non-technical role",
+   "Client Account Manager, Mid-Market Sales (Goods) — not a US location",
+   "Client Partner, Mid-Market Sales (B2B Services - Acquisitions) — non-technical role"
+  ],
+  "replit": [
+   "Senior Software Engineer, Compute Platform — senior/experienced role",
+   "Engineering Manager, Mobile — senior/experienced role",
+   "Senior/Product Marketing Manager — non-technical role",
+   "Cloud Security Lead — senior/experienced role",
+   "Software Engineer, Enterprise — not an early-career posting",
+   "Staff Software Engineer, Replit Cloud — senior/experienced role",
+   "Senior Software Engineer, Replit Cloud — senior/experienced role",
+   "Engineering Manager, UX — senior/experienced role"
+  ],
+  "robinhood": [
+   "Account Servicing Associate — title is not a technical role",
+   "AI Operations Engineer, Enterprise Tech — not an early-career posting",
+   "Android Engineer, Government Products — not an early-career posting",
+   "Android Engineer, Money Experience — not an early-career posting",
+   "Android Engineer, Social — not an early-career posting",
+   "Applications Developer, Workday — not a US location",
+   "Assistant General Counsel, Canada — not a US location",
+   "Assistant General Counsel, Credit Cards — title is not a technical role"
+  ],
+  "runway": [
+   "⚙️ Senior/Staff Platform Engineer — not a US location",
+   "⚙️ Senior/Staff Product Engineer — not a US location",
+   "⚙️ Engineering Manager — not a US location"
+  ],
+  "salesforce": [
+   "Strategic Events Associate Manager — title is not a technical role",
+   "Customer Success Manager - Core Clouds — not a US location",
+   "Lead, Specialist SE — not a US location",
+   "Lead, Specialist Solution Engineer — not a US location",
+   "Account Executive - Regrello (Agentforce Operations ) — not a US location",
+   "Account Solution Engineer - Enterprise Nonprofit Team — not a US location",
+   "Specialist Enterprise Account Executive – Department of Interior (Tableau) — not a US location",
+   "Summer 2027 Intern - Finance Operations Associate — not a US location"
+  ],
+  "squarepoint": [
+   "APAC Delta One Trader — not a US location",
+   "Assistant Controller - Broker Dealer — not a US location",
+   "Assistant Controller — CLO Products — not a US location",
+   "Assistant Controller - Management Company — not a US location",
+   "Campus Recruitment Specialist — not a US location",
+   "Corporate Access Associate — title is not a technical role",
+   "Desk Quant Analyst — not a US location",
+   "Finance Analyst – General Ledger — not a US location"
+  ],
+  "suno": [
+   "Senior / Staff Software Engineer, Frontend — senior/experienced role",
+   "Staff / Senior Software Engineer, Platform Teams — senior/experienced role",
+   "Staff / Senior Software Engineer, Product Teams — senior/experienced role",
+   "Machine Learning Scientist — not an early-career posting",
+   "Software Engineer, Android — not an early-career posting",
+   "iOS Engineer — not an early-career posting",
+   "Software Engineer, Growth — not an early-career posting",
+   "Software Engineer, Trust & Safety — not an early-career posting"
+  ],
+  "supabase": [
+   "AI Platform Engineer — not a US location",
+   "Customer Solution Architect (AMER) — not a US location",
+   "Support Engineer (EMEA) — not a US location",
+   "Support Engineer (AMER) — not a US location",
+   "Support Engineer (APAC) — not a US location",
+   "Support Engineer (APAC - Weekends) — not a US location",
+   "Multigres Engineer — not a US location",
+   "Developer Relations Engineer — not an early-career posting"
+  ],
+  "tenstorrent": [
+   "AI/ML Physical Design Flow Engineer — not an early-career posting",
+   "ATE Test Development Engineer — not an early-career posting",
+   "Business Development Lead Autonomy APAC — not a US location",
+   "Business Development Lead, Autonomy & Robotics — non-technical role",
+   "Chiplet Physical Design Engineer — not an early-career posting",
+   "C++ Machine Learning Engineer, Models Training — not a US location",
+   "Corporate Controller — non-technical role",
+   "Cost Accounting Lead — non-technical role"
+  ],
+  "vanta": [
+   "Account Executive, Early Stage - UK&I — not a US location",
+   "Senior Fullstack Software Engineer, GRC — not a US location",
+   "Backend Senior Software Engineer, Identity — not a US location",
+   "Account Executive, Early Stage - UK&I — not a US location",
+   "Senior Fullstack Software Engineer, Expansion — not a US location",
+   "Senior Fullstack Software Engineer, GRC — not a US location",
+   "Sales Development Representative, Enterprise — non-technical role",
+   "Senior Software Engineer, AI Product — not a US location"
+  ],
+  "xtx-markets": [
+   "C++ Software Engineer — not a US location",
+   "Datacentre Operations Engineer — not a US location",
+   "Datacentre Operations Specialist — not a US location",
+   "Quality Engineer, Data Center Operations — not a US location",
+   "Realtime Analytics and Controls Developer — not a US location",
+   "Software Developer - Shared Engineering — not a US location",
+   "Technology Procurement Specialist — not a US location"
+  ],
+  "airtable": [
+   "Account Executive, Corporate — non-technical role",
+   "Account Executive, Strategic — non-technical role",
+   "Business Development Representative — non-technical role",
+   "Renewals Associate — title is not a technical role",
+   "Sales Manager, Strategic Accounts — non-technical role"
+  ],
+  "asana": [
+   "Administrative Business Partner — not a US location",
+   "AI GTM Account Executive — non-technical role",
+   "Analytical Engineer — not a US location",
+   "Analytical Engineering Manager — not a US location",
+   "API Support Engineer — not a US location",
+   "Backend Software Engineer — not a US location",
+   "Benefits Manager, NAMER — title is not a technical role",
+   "Business Value Consultant — title is not a technical role"
+  ],
+  "attentive": [
+   "Director, Customer Support — title is not a technical role",
+   "Director, Incentive Compensation — title is not a technical role",
+   "Director, Mid-Market Sales — non-technical role",
+   "Director of Engineer, AI Developer Experience — senior/experienced role",
+   "Director of Engineering, Cloud Platform — senior/experienced role",
+   "Director of Engineering, Marketing Agent Platform — non-technical role",
+   "Head of Applied Science / Data Science — senior/experienced role",
+   "Legal Operations Analyst — title is not a technical role"
+  ],
+  "broadcom": [
+   "Software Engineer (ICB 3) — not an early-career posting",
+   "R&D Fab Process Engineer — non-CS engineering discipline",
+   "Staff Memory Circuit Design Engineer — not a US location",
+   "Lead Solutions Architect (UAE, Remote) — not a US location",
+   "Lead Solutions Architect — not a US location",
+   "Technical Support Engineer — not a US location",
+   "Physical Design Engineer — not a US location",
+   "DFT Lead Engineer — senior/experienced role"
+  ],
+  "chime": [
+   "AI/ML Engineer — not an early-career posting",
+   "Business Control Manager — title is not a technical role",
+   "Commercial Counsel — title is not a technical role",
+   "Content Marketing Manager, SEO & AI Search — non-technical role",
+   "Director, Corporate Strategy — title is not a technical role",
+   "Director, Lifecycle Marketing Operations — non-technical role",
+   "Director of Communications & Content, Chime Enterprise — title is not a technical role",
+   "Director of Growth and Acquisition Marketing — non-technical role"
+  ],
+  "dropbox": [
+   "Account Executive — non-technical role",
+   "Backend Product Software Engineer — not a US location",
+   "Customer Success Manager — Japan — not a US location",
+   "Director of Pricing and Packaging — title is not a technical role",
+   "Full Stack Product Software Engineer — not a US location",
+   "Full Stack Product Software Engineer — not a US location",
+   "Infrastructure Software Engineer — not a US location",
+   "Integrated Campaign Strategist — title is not a technical role"
+  ],
+  "flexport": [
+   "Account Executive — non-technical role",
+   "Account Executive — non-technical role",
+   "Account Executive, Enterprise — not a US location",
+   "Account Executive, Enterprise — not a US location",
+   "Account Executive, Enterprise — not a US location",
+   "Account Executive, Enterprise — not a US location",
+   "Account Executive, Flexport Capital — non-technical role",
+   "Account Executive I (Farmer) — non-technical role"
+  ],
+  "gong": [
+   "AI Enterprise Architect — senior/experienced role",
+   "Backend Engineer, Communications Capture — not a US location",
+   "Commercial Account Executive — non-technical role",
+   "Commercial Account Executive — non-technical role",
+   "Commercial Account Executive — non-technical role",
+   "Commercial Account Executive ( Australia and SEA focus ) — not a US location",
+   "Commercial Account Executive, DACH — not a US location",
+   "Commercial Account Executive, DACH — not a US location"
+  ],
+  "gusto": [
+   "AI Operations Program Manager, Benefits — non-technical role",
+   "Channel Partnerships Manager, Investor Ecosystems (VC & PE) — title is not a technical role",
+   "Compensation Partner — title is not a technical role",
+   "Data Scientist, Risk — not an early-career posting",
+   "Enhanced Due Diligence Investigations Analyst — title is not a technical role",
+   "Enterprise Application AI Engineer — not an early-career posting",
+   "FP&A AI Architect — senior/experienced role",
+   "Fraud Investigations Analyst — title is not a technical role"
+  ],
+  "instacart": [
+   "Account Manager — non-technical role",
+   "Activation Sales Development Representative II — non-technical role",
+   "Bilingual Customer Experience Specialist (Spanish) — title is not a technical role",
+   "Bilingual Customer Experience T3 Specialist (Spanish) — title is not a technical role",
+   "Bilingual CX Specialist (French) — title is not a technical role",
+   "Billing Operations Lead — not a US location",
+   "Billing Operations Lead — title is not a technical role",
+   "Chief of Staff, Online Grocery — not a US location"
+  ],
+  "intel": [
+   "Software Application Development Engineer — not an early-career posting",
+   "Manufacturing Equipment Technician (MTE) - Front End Nights Shift - Shift 4 — non-technical role",
+   "Robotics PhD Intern — not a US location",
+   "Partner and Customer PR Manager — not a US location",
+   "Install Qualification Operations Specialist (Contract) — title is not a technical role",
+   "Division Supply Planning Analyst — not a US location",
+   "Sort/Test Module Engineering Manager — not a US location",
+   "AI SW Engineering Student — not a US location"
+  ],
+  "klaviyo": [
+   "Account Executive - Commercial — not a US location",
+   "Account Executive Commercial, Italian Speaker — not a US location",
+   "Account Executive, Large Enterprise — non-technical role",
+   "Account Executive, Large Enterprise — non-technical role",
+   "Account Executive, Large Enterprise — non-technical role",
+   "Account Executive, Large Enterprise — non-technical role",
+   "Account Executive, Large Enterprise — non-technical role",
+   "Account Executive, Large Enterprise — non-technical role"
+  ],
+  "mixpanel": [
+   "Business Development Associate — not a US location",
+   "Commercial Counsel, APAC — not a US location",
+   "Customer Value Architect — not a US location",
+   "Customer Value Architect III — not a US location",
+   "Customer Value Architect III — title is not a technical role",
+   "Customer Value Architect III — title is not a technical role",
+   "Delivery Engineer — not a US location",
+   "Delivery Engineer, EMEA — not a US location"
+  ],
+  "okta": [
+   "Account Executive Auth0 — not a US location",
+   "Account Executive Large Enterprise Public Sector — not a US location",
+   "AE, Okta & Auth0 — not a US location",
+   "AI Trainer — not a US location",
+   "Alliance Partnership Manager — not a US location",
+   "Area Sales Director, Corporate Sales- New Accounts (Auth0) — non-technical role",
+   "Area Sales Director, Corporate Sales- New Accounts (Okta) — non-technical role",
+   "Area Sales Director, Enterprise (Auth0) — non-technical role"
+  ],
+  "quadrature": [
+   "Internships — not a US location",
+   "Quantitative Developer — not a US location",
+   "We're Hiring! — not a US location"
+  ],
+  "railway": [
+   "Senior Full-Stack Engineer - Product — not a US location",
+   "Infrastructure Engineer — not a US location",
+   "Infra Engineer - Datacenters — not an early-career posting",
+   "Senior Platform Engineer: Storage — not a US location",
+   "Senior Infra Engineer: Observability — not a US location",
+   "Senior Infra Engineer: Baremetal Orchestration — not a US location",
+   "Senior Product Engineer, Scalability — not a US location"
+  ],
+  "render": [
+   "Developer Programs Lead — senior/experienced role",
+   "Software Engineer, Product (all levels) — not an early-career posting",
+   "Software Engineer, Security (all levels) — not an early-career posting",
+   "Software Engineer, Infrastructure (all levels) — not an early-career posting",
+   "Software Engineer, Billing (all levels) — not an early-career posting",
+   "Software Engineer, Growth (all levels) — not an early-career posting",
+   "Software Engineer, Expansion (all levels) — not an early-career posting",
+   "Engineering Manager, Platform — senior/experienced role"
+  ],
+  "sentry": [
+   "Staff Software Engineer, AI Platform — senior/experienced role",
+   "Senior Software Engineer, AI Platform — senior/experienced role",
+   "Senior Developer Experience Engineer — senior/experienced role",
+   "Forward Deployed Engineer — not an early-career posting",
+   "Senior Technical Customer Success Manager — non-technical role",
+   "Technical Enablement Director — title is not a technical role",
+   "Staff Software Engineer, Issues — senior/experienced role",
+   "Staff Software Engineer, Issues — not a US location"
+  ],
+  "tailscale": [
+   "ABM Campaign Manager — not a US location",
+   "Analytics Engineer, Data — not an early-career posting",
+   "Commercial Legal Counsel — non-technical role",
+   "Customer Account Executive — not a US location",
+   "Customer Account Executive — not a US location",
+   "Customer Account Executive — non-technical role",
+   "Customer Reliability Engineer — not an early-career posting",
+   "Customer Support Engineer (Tier 1) — not a US location"
+  ],
+  "temporal": [
+   "Technical Executive Communications, Senior Manager — title is not a technical role",
+   "Senior Product Manager, Hybrid Platform & Deployment Models — senior/experienced role",
+   "Senior Developer Success Engineer - West — senior/experienced role",
+   "Staff Solutions Architect, Banking (India) — not a US location",
+   "Account Executive, New Logo (France) — not a US location",
+   "Staff Software Engineer, Open Source Server — senior/experienced role",
+   "Senior Software Engineer, Cloud Data Storage — senior/experienced role",
+   "Senior Developer Success Engineer - East — senior/experienced role"
+  ],
+  "twilio": [
+   "Account Executive 4 — non-technical role",
+   "Americas Sales Business Partner Manager — non-technical role",
+   "Applications Engineer 2 — not a US location",
+   "Billing Operations Analyst 1 — not a US location",
+   "CEO Communications Director — title is not a technical role",
+   "Commercial Finance Manager, Carrier Relations — title is not a technical role",
+   "Compliance Operations Specialist — not a US location",
+   "Compliance Operations Specialist 1 — not a US location"
+  ],
+  "warp": [
+   "Sales Development Representative — non-technical role",
+   "Account Executive — non-technical role",
+   "Software Engineer, Product — not an early-career posting",
+   "Tax Operations Specialist — title is not a technical role",
+   "Design Engineer — not an early-career posting",
+   "Account Manager — non-technical role",
+   "GTM Engineer – Revenue Systems — non-technical role",
+   "Customer Activations Manager — title is not a technical role"
+  ],
+  "zed": [
+   "Backend Engineer, Cloud — not a US location",
+   "Designer — not a US location"
+  ]
+ }
+}
